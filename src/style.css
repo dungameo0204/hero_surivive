@@ -1,0 +1,215 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.vanilla:hover {
+  filter: drop-shadow(0 0 2em #f7df1eaa);
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+
+/* ... (Giữ code cũ) ... */
+
+/* Thêm vào cuối file */
+.hidden { display: none !important; }
+
+#upgrade-menu {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(30, 30, 30, 0.95);
+    border: 4px solid #8e44ad;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    z-index: 100; /* Đè lên canvas */
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    border-radius: 10px;
+    min-width: 300px;
+}
+
+#upgrade-menu h2 {
+    color: #f1c40f;
+    margin-top: 0;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+.upgrade-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #2c3e50;
+    color: white;
+    border: 2px solid #7f8c8d;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.upgrade-btn:hover {
+    background: #e74c3c;
+    border-color: white;
+    transform: scale(1.05);
+}
+
+/* ... Giữ code cũ ... */
+.hidden { display: none !important; }
+
+#upgrade-menu {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(20, 20, 20, 0.98);
+    border: 4px solid #8e44ad;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    z-index: 100;
+    border-radius: 15px;
+    width: 80%; /* Rộng ra để chứa thẻ ngang */
+    max-width: 900px;
+}
+
+#options-container {
+    display: flex; /* Xếp hàng ngang */
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.upgrade-btn {
+    background: linear-gradient(180deg, #2c3e50, #000);
+    color: #ecf0f1;
+    border: 2px solid #95a5a6;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 200px; /* Kích thước thẻ */
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px;
+    transition: 0.2s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.upgrade-btn:hover {
+    transform: translateY(-10px) scale(1.05);
+    border-color: #f1c40f;
+    background: linear-gradient(180deg, #34495e, #1a1a1a);
+}
+
+.card-icon {
+    font-size: 60px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #f1c40f;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #bdc3c7;
+    line-height: 1.4;
+}
